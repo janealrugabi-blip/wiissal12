@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E438AA3E2E9276EB00BA512A /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = E438AA3D2E9276EB00BA512A /* File.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E438AA2D2E9270C500BA512A /* wiissal12.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = wiissal12.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E438AA3D2E9276EB00BA512A /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		E438AA242E9270C500BA512A = {
 			isa = PBXGroup;
 			children = (
+				E438AA3D2E9276EB00BA512A /* File.swift */,
 				E438AA2F2E9270C500BA512A /* wiissal12 */,
 				E438AA2E2E9270C500BA512A /* Products */,
 			);
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E438AA3E2E9276EB00BA512A /* File.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
